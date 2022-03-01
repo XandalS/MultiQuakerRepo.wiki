@@ -1,0 +1,3 @@
+This is the next step I took after completing the top down map and getting some reviews of it. Looking at the structure I agreed that overall the project was way too semetrical and that I needed to give some variety to the players both in terms of cover as well as terrain. With this in mind I set out creating a similar structure to the original arena but boxed it out before making a passageway at the south side of the arena. ![Screenshot 2022-03-01 164704](https://user-images.githubusercontent.com/93745805/156262297-11d427c5-542c-4bc6-8b5d-50a0bbea4642.png) This small passage led to an outside area that had
+
+ 
