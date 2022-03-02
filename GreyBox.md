@@ -8,3 +8,4 @@ Afterwards going down you can see a path with multiple points of cover. At the e
 This hole is one of the more safer options for players to jump down from the top floor. The top floor is going to contain more glamorous gear and powerful weapons but for now it is a more empty space with some small points of cover.
 ![Screenshot 2022-03-01 164941](https://user-images.githubusercontent.com/93745805/156271756-1b6040a9-fa0c-4c88-a680-dd719c6b0345.png)
 
+Link to the Video https://youtu.be/azICreIL9qI
