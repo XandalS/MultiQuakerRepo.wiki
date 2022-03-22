@@ -1,2 +1,6 @@
-Explain that you finished the map and that the latest release can be found in the releases (Links to an external site.) section of your GitHub repository. Be sure to create a clickable link to that section like I did.
-Add a couple compelling, in-engine screenshots of your map. You can optionally add a top down view screenshot of your final map layout from Trenchbroom. If you do so, crop out the editor toolbars and just show a good camera view. You can turn off the entity view or grid view if you feel it helps the image look better.
+The maps final update has been pushed. You can find it here https://github.com/XandalS/MultiQuakerRepo/releases/tag/v1.0.0 for all who wish to try it out.
+Top Down:
+![Final Multiplayer Map Layout](https://user-images.githubusercontent.com/93745805/159576266-d4a78d99-8a30-4cfd-9cb5-e8bae12501ae.png)
+Side View:
+![Final Multiplayer Map Layout Side](https://user-images.githubusercontent.com/93745805/159576498-93577909-0e1a-44d0-9a9e-054ceedd7954.png)
+
