@@ -2,7 +2,9 @@ After the third session of playtesting I decided to work a bit more on the level
 For those who wish to reference the choices I made here are the 3 surveys that I gave the play testers after they played the level. The order is from earliest to most recent.
 
 https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjVzKTVMrNkBPvYgmSd2T_CNUOEFaRjhSOUNSUk9HMVRMRUs2QU9QSDE1MS4u&AnalyzerToken=nD7evcjSsvZirRVIDVxXABoHaHdkmppv
+
 https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjVzKTVMrNkBPvYgmSd2T_CNUMzhPVExFNFRMMExGTE42Mk5TS0FMVzE2NC4u&AnalyzerToken=IM0fPd5uAtJFuORjM1m4xMRHhvknbAjS
+
 https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjVzKTVMrNkBPvYgmSd2T_CNUMkdCREFBMVU0WFgwWEg3NjZTNkNQM0M5TS4u&AnalyzerToken=gjOseeZBLoiZCFYlkuUGHviKtKjZ8NyP
 
 For the next play test I will see how the players feel about map size before trying to figure out how else I can try to either shrink it or expand upon what is already there. I will also see if just adding the nail gun was enough to liven up combat or if there is something else that I need to do in order to make the level flourish more.
